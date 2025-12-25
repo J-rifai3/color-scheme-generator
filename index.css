@@ -1,0 +1,177 @@
+html, body {
+    margin: 0;
+    padding: 0;
+    font-family: Inter, sans-serif;
+}
+
+/** HEADER */
+
+header {
+    display: flex;
+    padding: 1.4em 1.2em;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 3;
+    border-bottom: 1px solid #D1D5DB;
+}
+
+input[type="color"] {
+    min-width: 61px;
+    height: 42px;
+    border: 0.5px solid #313131;
+    outline: none;
+}
+
+select, button, input[type="color"] {
+    cursor: pointer;
+    box-shadow: 0px 1px 2px #0000000D;
+}
+
+select {
+    padding: 0.5em 0.75em;
+    min-width: 90%;
+    border-radius: 6px;
+    border: 1px solid #D1D5DB;
+    font-family: inherit;
+    font-weight: 400;
+    font-size: 1rem;
+    line-height: 24px;
+    color: #111827;
+    appearance: none;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+}
+
+select:hover, 
+select:active, 
+select:focus,
+button:hover,
+button:active,
+button:focus {
+    outline: none;
+    background-color: lightgray;
+    border-color: gray;
+}
+
+.select-wrapper {
+    display: flex;
+    padding: 0;
+    margin: 0;
+    justify-content: center;
+    width: 100%;
+    position: relative;
+}
+
+.select-wrapper i {
+    position: absolute;
+    pointer-events: none;   
+    top: 0.15em;
+    right: 10%;
+    cursor: pointer;
+}
+
+.fa-angle-down {
+    color: #9CA3AF;
+}
+
+option {
+    display: flex;
+    color: blue;
+}
+
+button {
+    font-family: inherit;
+    font-size: 0.75rem /*12px*/;
+    font-weight: 500;
+    padding: 1.08em 0.92em;
+    border: 1px solid #D1D5DB;
+    background-color: white;
+    border-radius: 4px;
+    color: #374151;
+    min-width: 140px;
+}
+
+.buttons {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* MAIN */
+
+main {
+    display: flex;
+}
+
+.color-div {
+    height: 550px;
+    width: 20vw;
+    display: block;
+    background: blue;
+}
+
+.color-div-1 {
+    background-color: #F55A5A;
+}
+
+.color-div-2 {
+    background-color: #2B283A;
+}
+
+.color-div-3 {
+    background-color: #FBF3AB;
+}
+
+.color-div-4 {
+    background-color: #AAD1B6;
+}
+
+.color-div-5 {
+    background-color: #A626D3;
+}
+
+/* FOOTER */
+
+footer {
+    display: flex;
+    justify-content: space-around;
+    box-sizing: border-box;
+    background-color: white;
+    padding: 0.92em 0;
+    z-index: 2;
+    font-size: 1rem;
+    line-height: 2em;
+    font-weight: 500;
+}
+
+.hex-text {
+    cursor: pointer;
+}
+
+/* UTILITY */
+
+.dark-back {
+    background-color: #1F2937;
+    color: #D5D4D8;
+}
+
+.dark-select {
+    background-color: #1F293A;
+    color: #D5D4D8;
+    border-color: #D1D5DB;
+}
+
+.dark-btn {
+    background-color: #3D4B60;
+    border: none;
+    color: white;
+}
+
+.dark-select:hover,
+.dark-select:active,
+.dark-select:focus,
+.dark-btn:hover,
+.dark-btn:active,
+.dark-btn:focus  {
+    background-color: #111827;
+}

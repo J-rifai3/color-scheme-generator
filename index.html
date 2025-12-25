@@ -1,0 +1,47 @@
+<html>
+    <head>
+        <title>Color Scheme Generator</title>
+        
+        <link rel="stylesheet" href="index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    </head>
+    <body>
+        <header>
+            <input type="color" id="color-picker">
+            <div class="select-wrapper">
+                <i class="fa-solid fa-angle-down fa-2x"></i>
+                <select id="color-selector">
+                    <option value="monochrome">Monochrome</option>
+                    <option value="monochrome-dark">Monochrome-dark</option>
+                    <option value="monochrome-light">Monochrome-light</option>
+                    <option value="analogic">Analogic</option>
+                    <option value="complement">Complement</option>
+                    <option value="analogic-complement">Analogic-complement</option>
+                    <option value="triad">Triad</option>
+                </select>
+            </div>
+            <div class="buttons">
+                <button id="dark-mode-btn">Dark Mode On/Off</button>
+                <button id="get-colors-btn">Get color scheme</button>
+            </div>
+        </header>
+        <main>
+            <div class="color-div color-div-1"></div>
+            <div class="color-div color-div-2"></div>
+            <div class="color-div color-div-3"></div>
+            <div class="color-div color-div-4"></div>
+            <div class="color-div color-div-5"></div>
+        </main>
+        <footer>
+            <p class="hex-text" id="hex-text-1">#F55A5A</p>
+            <p class="hex-text" id="hex-text-2">#2B283A</p>
+            <p class="hex-text" id="hex-text-3">#FBF3AB</p>
+            <p class="hex-text" id="hex-text-4">#AAD1B6</p>
+            <p class="hex-text" id="hex-text-5">#A626D3</p>
+        </footer>
+        <script src="index.js"></script>
+    </body>
+</html>
